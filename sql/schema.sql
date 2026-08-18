@@ -1,0 +1,2 @@
+-- Star schema: stg_sales (staging), dim_customers, dim_products, fact_sales,
+-- etl_rejected_sales (rejected-record audit table).

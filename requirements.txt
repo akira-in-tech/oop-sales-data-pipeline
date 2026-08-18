@@ -1,0 +1,3 @@
+# Planned minimal dependencies (not yet pinned/installed):
+# psycopg2-binary   - PostgreSQL driver
+# python-dotenv     - load .env for PipelineConfig
