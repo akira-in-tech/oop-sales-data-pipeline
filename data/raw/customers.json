@@ -1,0 +1,6 @@
+[
+  {"customer_id": "C001", "name": "Alice Chen", "email": "alice@example.com", "region": "West"},
+  {"customer_id": "C002", "name": "Ben Ortiz", "email": "ben@example.com", "region": "East"},
+  {"customer_id": "C003", "name": "Carla Diaz", "email": "carla@example.com", "region": "South"},
+  {"customer_id": "C004", "name": "Dev Patel", "email": "dev@example.com", "region": "North"}
+]
